@@ -283,7 +283,7 @@ All charts should be generated using the actual dataset and saved in the `images
 
 **Suggested Visualization:** KPI summary or dashboard.
 
-![Customer Purchase Overview](images/customer-purchase-overview.png)
+![Customer Purchase Overview](images/customer-purchase-overview.jpeg)
 
 *Figure 1: Customer purchase overview.*
 
@@ -293,7 +293,7 @@ All charts should be generated using the actual dataset and saved in the `images
 
 **Suggested Visualization:** Bar chart.
 
-![Product Category Analysis](images/product-category-analysis.png)
+![Product Category Analysis](images/product-category-analysis.jpeg)
 
 *Figure 2: Product category purchasing comparison.*
 
@@ -303,7 +303,7 @@ All charts should be generated using the actual dataset and saved in the `images
 
 **Suggested Visualization:** Line chart.
 
-![Monthly Purchasing Trends](images/monthly-purchasing-trends.png)
+![Monthly Purchasing Trends](images/monthly-purchasing-trends.jpeg)
 
 *Figure 3: Monthly customer purchasing trends.*
 
@@ -313,7 +313,7 @@ All charts should be generated using the actual dataset and saved in the `images
 
 **Suggested Visualization:** Histogram or box plot.
 
-![Customer Spending Distribution](images/customer-spending-distribution.png)
+![Customer Spending Distribution](images/customer-spending-distribution.jpeg)
 
 *Figure 4: Distribution of customer spending.*
 
@@ -323,7 +323,7 @@ All charts should be generated using the actual dataset and saved in the `images
 
 **Suggested Visualization:** Bar chart or rating distribution chart.
 
-![Customer Rating Analysis](images/customer-rating-analysis.png)
+![Customer Rating Analysis](images/customer-rating-analysis.jpeg)
 
 *Figure 5: Customer rating analysis.*
 
